@@ -1,4 +1,4 @@
-const CACHE='habit-studio-v1.6';
+const CACHE='habit-studio-v1.7';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./bienvenida.html'];
 const shell=new Set(FILES.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
